@@ -1,0 +1,18 @@
+{
+  "name": "camp-alloc-v2",
+  "version": "2.3.0",
+  "private": true,
+  "description": "Camp room allocation system — Wyndham / DDR sites",
+  "scripts": {
+    "dev":              "node dev-server.js",
+    "dev:port":         "node dev-server.js --port 4000",
+    "worker":           "npx wrangler dev --port 8787",
+    "worker:staging":   "npx wrangler dev --port 8788",
+    "deploy":           "npx wrangler deploy",
+    "db:migrate":       "npx wrangler d1 migrations apply campallocationv2 --remote",
+    "db:migrate:local": "npx wrangler d1 migrations apply campallocationv2 --local"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
